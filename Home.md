@@ -2,4 +2,4 @@ This is a repository of various data processing scripts that were used to create
 
 ## Folders
 
-1. rename-images
+1. [rename-images](https://github.com/AmericanNumismaticSociety/migration_scripts/wiki/rename-images)
